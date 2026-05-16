@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Desafio Converso de Dinheiro</title>
+</head>
+<body>
+    <header>
+        <img src="" alt="Logo Converso de dinheiro">
+    </header>
+    <main>
+        <form action="">
+            <label for="converts-from">Converter <b>de</b></label>
+            <input type="number" placeholder="R$ Real Brasileiro" name="converts-from" />
+            <label for="converts-to">Converter <b>para</b></label>
+            <select name="converts-to" id="converts-to">
+                <option value="USD">USD Dólar Americano</option>
+                <option value="EUR">EUR Euro</option>
+                <option value="BIT">BIT BitCoin</option>
+                <option value="ETH">ETH Ethereum</option>
+            </select>
+            <label for="value-to"><b>Valor</b></label>
+            <input type="number" placeholder="R$10.000,00" name="value-to"/>
+            <button type="submit">Converter</button>
+        </form>
+        <div>
+            <div>
+                <img src="" alt="Bandeira do Brasil">
+                <p>Real</p>
+                <p id="value-from-convert">R$0,00</p>
+            </div>
+            <img src="" alt="Seta para baixo">
+            <div>
+                <img src="" alt="Bandeira dos Estados Unidos">
+                <p id="name-country">Dólar Americano</p>
+                <p id="value-to-convert">USD0,00</p>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
