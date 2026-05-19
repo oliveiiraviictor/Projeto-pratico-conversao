@@ -32,24 +32,24 @@ main{
     border-radius: 20px;
 }
 
-form{
+.info-convert{
     display: flex;
     flex-direction: column;
     gap: 16px;
     background: rgba(244, 244, 244, 1);
 }
 
-form label{
+.info-convert label{
     font-size: 14px;
     line-height: 18px;
     background: rgba(244, 244, 244, 1);
 }
 
-form label b{
+.info-convert label b{
     background: rgba(244, 244, 244, 1);
 }
 
-form input {
+.info-convert input {
     background: rgba(244, 244, 244, 1);
     padding: 18px 0 18px 16px;
     font-size: 16px;
@@ -65,7 +65,7 @@ input[type=number]::-webkit-outer-spin-button {
   margin: 0; 
 }
 
-form select {
+.info-convert select {
     background: rgba(244, 244, 244, 1);
     padding: 18px 0 18px 16px;
     font-size: 16px;
@@ -75,12 +75,12 @@ form select {
     border-radius: 4px;
 }
 
-form label{
+.info-convert label{
     display: flex;
     flex-direction: column;
 }
 
-form button{
+.info-convert button{
     background: rgba(138, 81, 252, 1);
     color: rgba(244, 244, 244, 1);
     padding: 18px;
@@ -110,13 +110,6 @@ form button{
     width: 35px;
     height: 50px;
     margin: 0 auto;
-}
-
-.result-from img{
-    width: 36px;
-    height: 50px;
-    border-radius: 50%;
-    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
 }
 
 .result-converts p{
